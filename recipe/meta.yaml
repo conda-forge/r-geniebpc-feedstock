@@ -3,7 +3,7 @@
 
 package:
   name: r-geniebpc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 286a9018f449644b3c5b8614aabf22c2b04ebb36dd5610effe2b5bcaa9b50b80
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
